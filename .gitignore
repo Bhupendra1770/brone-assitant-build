@@ -1,0 +1,8 @@
+# build files
+window/
+mac/
+*.exe
+*.dmg
+*.zip
+dist/
+build/
