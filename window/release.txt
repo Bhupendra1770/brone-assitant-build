@@ -1,0 +1,5 @@
+Tag version:
+v1.0.0
+
+Release title:
+Brone Assistant v1.0.0
